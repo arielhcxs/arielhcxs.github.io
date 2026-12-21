@@ -1,0 +1,904 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>被强制催眠后上瘾了_心理疏导与自我觉察_放松疗愈成瘾解析</title>
+<meta name="description" content="围绕“被强制催眠后上瘾了”这一心理体验，提供放松疗愈、自我觉察、情绪疏导与睡前安眠的科普解读、方法建议与案例观察。">
+<meta name="keywords" content="被强制催眠后上瘾了,催眠体验,放松疗愈,自我觉察,睡前安眠,情绪疏导">
+<meta name="author" content="眠光心屿">
+<meta name="theme-color" content="#1f3a4d">
+<link rel="canonical" href="https://www.mianguang-xinyu.example/">
+<style>
+:root{
+  --brand:#1f3a4d;
+  --brand-2:#2f6b73;
+  --accent:#e0a24a;
+  --accent-soft:#f6e3c3;
+  --ink:#16222b;
+  --ink-2:#43535f;
+  --line:#dbe4ea;
+  --bg:#f4f8fa;
+  --card:#ffffff;
+  --radius:18px;
+  --shadow:0 10px 30px rgba(22,34,43,.08);
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;
+  font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,-apple-system,sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.8;
+  font-size:clamp(15px,.95rem + .2vw,17px);
+}
+img{max-width:100%;height:auto;display:block}
+a{color:var(--brand-2);text-decoration:none}
+a:hover,a:focus{text-decoration:underline}
+button{font-family:inherit;cursor:pointer}
+:focus-visible{outline:3px solid var(--accent);outline-offset:3px;border-radius:6px}
+::selection{background:var(--accent-soft);color:var(--ink)}
+
+/* Header */
+.site-header{
+  position:sticky;top:0;z-index:50;
+  background:rgba(31,58,77,.96);
+  backdrop-filter:blur(8px);
+  color:#eaf2f6;
+  border-bottom:1px solid rgba(255,255,255,.08);
+}
+.header-inner{
+  max-width:1180px;margin:0 auto;
+  display:flex;align-items:center;justify-content:space-between;
+  gap:1rem;padding:.75rem 1.25rem;
+}
+.logo{
+  display:flex;align-items:center;gap:.6rem;
+  font-size:1.15rem;font-weight:700;letter-spacing:.04em;
+  color:#fff;text-decoration:none;
+}
+.logo:hover{text-decoration:none}
+.logo-mark{
+  width:34px;height:34px;border-radius:50%;
+  background:radial-gradient(circle at 32% 30%,#f7d9a4,#e0a24a 55%,#2f6b73);
+  box-shadow:0 0 0 3px rgba(224,162,74,.25);
+  flex:0 0 auto;
+}
+.nav-toggle{
+  display:none;
+  background:transparent;border:1px solid rgba(255,255,255,.35);
+  color:#fff;border-radius:10px;padding:.45rem .7rem;font-size:.9rem;
+}
+.nav{display:flex;align-items:center;gap:.25rem;flex-wrap:wrap}
+.nav a{
+  color:#d8e5ec;padding:.45rem .7rem;border-radius:9px;font-size:.92rem;
+  transition:background .2s,color .2s;
+}
+.nav a:hover,.nav a:focus{background:rgba(255,255,255,.12);color:#fff;text-decoration:none}
+.nav a.active{background:var(--accent);color:#2a1c05;font-weight:600}
+
+/* Hero */
+.hero{
+  position:relative;overflow:hidden;
+  background:linear-gradient(150deg,#1f3a4d 0%,#24505c 45%,#2f6b73 100%);
+  color:#eef6f9;
+}
+.hero::after{
+  content:"";position:absolute;inset:auto -10% -40% -10%;
+  height:60%;border-radius:50%;
+  background:radial-gradient(ellipse at center,rgba(224,162,74,.35),transparent 70%);
+  pointer-events:none;
+}
+.hero-inner{
+  position:relative;z-index:1;
+  max-width:1180px;margin:0 auto;
+  display:grid;grid-template-columns:1.15fr .85fr;gap:2.2rem;
+  align-items:center;padding:3.4rem 1.25rem 4rem;
+}
+.hero h1{
+  font-size:clamp(1.9rem,1.2rem + 2.6vw,3.1rem);
+  line-height:1.25;margin:0 0 1rem;letter-spacing:.01em;
+}
+.hero h1 span{color:var(--accent-soft)}
+.hero p.lead{
+  font-size:1.05rem;color:#d5e5ec;max-width:46ch;margin:0 0 1.6rem;
+}
+.hero-actions{display:flex;flex-wrap:wrap;gap:.8rem}
+.btn{
+  display:inline-flex;align-items:center;gap:.5rem;
+  padding:.72rem 1.35rem;border-radius:999px;border:1px solid transparent;
+  font-weight:600;font-size:.95rem;transition:transform .2s,box-shadow .2s,background .2s;
+}
+.btn-primary{background:var(--accent);color:#2a1c05}
+.btn-primary:hover{background:#efb463;transform:translateY(-2px);box-shadow:0 8px 20px rgba(224,162,74,.35);text-decoration:none}
+.btn-ghost{border-color:rgba(255,255,255,.4);color:#eef6f9}
+.btn-ghost:hover{background:rgba(255,255,255,.12);text-decoration:none}
+.hero-figure{
+  border-radius:24px;overflow:hidden;
+  border:1px solid rgba(255,255,255,.18);
+  box-shadow:0 24px 50px rgba(8,20,28,.4);
+  background:#16303c;
+}
+.hero-figure img{aspect-ratio:4/3;object-fit:cover}
+.hero-badges{
+  display:flex;flex-wrap:wrap;gap:.5rem;margin-top:1.5rem;
+}
+.badge{
+  font-size:.8rem;padding:.3rem .75rem;border-radius:999px;
+  background:rgba(255,255,255,.1);border:1px solid rgba(255,255,255,.18);color:#dbeaf1;
+}
+
+/* Sections */
+main{display:block}
+.section{
+  max-width:1180px;margin:0 auto;padding:3.2rem 1.25rem;
+}
+.section-head{margin-bottom:1.8rem;max-width:70ch}
+.eyebrow{
+  font-size:.8rem;letter-spacing:.18em;text-transform:uppercase;
+  color:var(--brand-2);font-weight:700;margin:0 0 .5rem;
+}
+.section h2{
+  font-size:clamp(1.45rem,1.1rem + 1.3vw,2.05rem);
+  line-height:1.3;margin:0 0 .7rem;
+}
+.section > .section-head p{margin:0;color:var(--ink-2)}
+.alt{background:#ffffff}
+.alt-wrap{border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+
+/* Cards */
+.grid{display:grid;gap:1.25rem}
+.grid-3{grid-template-columns:repeat(3,1fr)}
+.grid-2{grid-template-columns:repeat(2,1fr)}
+.grid-4{grid-template-columns:repeat(4,1fr)}
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.35rem;display:flex;flex-direction:column;gap:.55rem;
+  transition:transform .22s ease,box-shadow .22s ease,border-color .22s;
+}
+.card:hover,.card:focus-within{
+  transform:translateY(-5px);box-shadow:var(--shadow);border-color:#b9d3dc;
+}
+.card h3{font-size:1.06rem;margin:0;line-height:1.45}
+.card p{margin:0;color:var(--ink-2);font-size:.95rem}
+.card .icon{
+  width:40px;height:40px;border-radius:12px;display:grid;place-items:center;
+  background:linear-gradient(135deg,#dff0f3,#f6e3c3);font-size:1.15rem;
+}
+
+/* Stats */
+.stats{
+  display:grid;grid-template-columns:repeat(4,1fr);gap:1rem;
+  margin-top:1.5rem;
+}
+.stat{
+  background:linear-gradient(180deg,#ffffff,#f1f8fa);
+  border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.15rem;text-align:center;
+}
+.stat strong{display:block;font-size:1.65rem;color:var(--brand-2);line-height:1.2}
+.stat span{font-size:.86rem;color:var(--ink-2)}
+
+/* Article / long text */
+.prose{max-width:78ch;margin:0 auto}
+.prose h3{margin-top:2rem;font-size:1.2rem}
+.prose p{color:var(--ink-2)}
+.prose ul{padding-left:1.2rem;color:var(--ink-2)}
+.prose li{margin:.35rem 0}
+.callout{
+  background:linear-gradient(135deg,#1f3a4d,#2f6b73);color:#e9f3f7;
+  border-radius:var(--radius);padding:1.5rem 1.6rem;margin:1.6rem 0;
+}
+.callout strong{color:var(--accent-soft)}
+
+/* Filter */
+.filter-bar{
+  display:flex;flex-wrap:wrap;gap:.6rem;align-items:center;
+  margin-bottom:1.2rem;
+}
+.filter-bar input[type=search]{
+  flex:1 1 240px;min-width:200px;
+  padding:.65rem .9rem;border-radius:12px;border:1px solid var(--line);
+  background:#fff;font-size:.95rem;color:var(--ink);
+}
+.filter-bar input[type=search]:focus{border-color:var(--brand-2);outline:none;box-shadow:0 0 0 3px rgba(47,107,115,.15)}
+.chip{
+  padding:.4rem .9rem;border-radius:999px;border:1px solid var(--line);
+  background:#fff;color:var(--ink-2);font-size:.85rem;transition:all .18s;
+}
+.chip:hover{border-color:var(--brand-2);color:var(--brand-2)}
+.chip.active{background:var(--brand);color:#fff;border-color:var(--brand)}
+.filter-empty{
+  display:none;padding:1rem;border-radius:12px;background:#fff;border:1px dashed var(--line);
+  color:var(--ink-2);font-size:.92rem;
+}
+
+/* Articles */
+.article-list{display:grid;gap:1.25rem;grid-template-columns:repeat(3,1fr)}
+.article{
+  background:#fff;border:1px solid var(--line);border-radius:var(--radius);
+  overflow:hidden;display:flex;flex-direction:column;
+  transition:transform .22s,box-shadow .22s;
+}
+.article:hover{transform:translateY(-5px);box-shadow:var(--shadow)}
+.article img{aspect-ratio:16/10;object-fit:cover}
+.article-body{padding:1.15rem;display:flex;flex-direction:column;gap:.5rem;flex:1}
+.article-body h3{margin:0;font-size:1.02rem;line-height:1.45}
+.article-body p{margin:0;font-size:.92rem;color:var(--ink-2)}
+.meta{display:flex;flex-wrap:wrap;gap:.6rem;font-size:.8rem;color:#6d7f8b;margin-top:auto;padding-top:.5rem}
+.article-actions{display:flex;flex-wrap:wrap;gap:.5rem;padding:0 1.15rem 1.15rem}
+.mini-btn{
+  border:1px solid var(--line);background:#f9fcfd;border-radius:999px;
+  padding:.35rem .8rem;font-size:.82rem;color:var(--ink-2);transition:all .18s;
+}
+.mini-btn:hover{border-color:var(--accent);color:#7a5408}
+.mini-btn.liked{background:#fdeccd;border-color:var(--accent);color:#7a5408;font-weight:600}
+.mini-btn.saved{background:#dff0f3;border-color:var(--brand-2);color:var(--brand);font-weight:600}
+
+/* FAQ */
+.faq{max-width:82ch;margin:0 auto;display:grid;gap:.8rem}
+.faq-item{border:1px solid var(--line);border-radius:14px;background:#fff;overflow:hidden}
+.faq-q{
+  width:100%;display:flex;justify-content:space-between;align-items:center;gap:1rem;
+  text-align:left;padding:1rem 1.15rem;background:#fff;border:0;
+  font-size:1rem;font-weight:600;color:var(--ink);
+}
+.faq-q:hover{background:#f6fbfc}
+.faq-q .plus{
+  flex:0 0 auto;width:26px;height:26px;border-radius:50%;
+  display:grid;place-items:center;background:#eaf4f7;color:var(--brand-2);
+  font-weight:700;transition:transform .2s;
+}
+.faq-item.open .plus{transform:rotate(45deg)}
+.faq-a{max-height:0;overflow:hidden;transition:max-height .3s ease;padding:0 1.15rem}
+.faq-a p{margin:0 0 1rem;color:var(--ink-2);font-size:.95rem}
+.faq-item.open .faq-a{max-height:400px}
+
+/* Table */
+.table-wrap{overflow-x:auto;border:1px solid var(--line);border-radius:var(--radius);background:#fff}
+table{border-collapse:collapse;width:100%;min-width:520px;font-size:.92rem}
+th,td{padding:.85rem 1rem;text-align:left;border-bottom:1px solid var(--line)}
+th{background:#eef6f8;color:var(--brand);font-weight:700;white-space:nowrap}
+tr:last-child td{border-bottom:0}
+tbody tr:hover{background:#f8fcfd}
+
+/* Quote */
+.quote-band{
+  background:#ffffff;border-radius:var(--radius);border:1px solid var(--line);
+  padding:2rem;display:grid;grid-template-columns:auto 1fr;gap:1.2rem;align-items:center;
+}
+.quote-band .mark{
+  font-size:3rem;line-height:1;color:var(--accent);font-family:Georgia,serif;
+}
+.quote-band blockquote{margin:0;font-size:1.08rem;color:var(--ink)}
+.quote-band cite{display:block;margin-top:.6rem;font-style:normal;font-size:.88rem;color:var(--ink-2)}
+
+/* Footer */
+.site-footer{
+  background:#162c38;color:#c9dbe4;padding:3rem 1.25rem 1.6rem;margin-top:1rem;
+}
+.footer-inner{max-width:1180px;margin:0 auto;display:grid;grid-template-columns:1.4fr 1fr 1fr;gap:2rem}
+.site-footer h4{color:#fff;margin:0 0 .8rem;font-size:1rem}
+.site-footer p{font-size:.9rem;margin:0 0 .6rem;color:#a9c1cd}
+.site-footer a{color:#c9dbe4;font-size:.9rem;display:block;padding:.15rem 0}
+.site-footer a:hover{color:var(--accent)}
+.footer-bottom{
+  max-width:1180px;margin:2rem auto 0;padding-top:1.2rem;
+  border-top:1px solid rgba(255,255,255,.12);
+  display:flex;flex-wrap:wrap;justify-content:space-between;gap:.8rem;
+  font-size:.82rem;color:#8fa9b6;
+}
+
+/* Toast + back-to-top */
+.toast{
+  position:fixed;left:50%;bottom:28px;transform:translate(-50%,20px);
+  background:#162c38;color:#f2f8fa;padding:.7rem 1.2rem;border-radius:999px;
+  font-size:.88rem;box-shadow:0 12px 30px rgba(8,20,28,.3);z-index:99;
+  opacity:0;pointer-events:none;transition:opacity .25s,transform .25s;
+}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+.to-top{
+  position:fixed;right:18px;bottom:18px;z-index:80;
+  width:46px;height:46px;border-radius:50%;border:1px solid var(--line);
+  background:#fff;color:var(--brand);font-size:1.1rem;display:grid;place-items:center;
+  box-shadow:var(--shadow);opacity:0;pointer-events:none;transition:opacity .25s,transform .25s;
+}
+.to-top.show{opacity:1;pointer-events:auto}
+.to-top:hover{transform:translateY(-3px)}
+
+/* Modal */
+.modal{
+  position:fixed;inset:0;z-index:100;display:none;
+  background:rgba(15,29,37,.55);padding:1.2rem;
+  align-items:center;justify-content:center;
+}
+.modal.open{display:flex}
+.modal-box{
+  background:#fff;border-radius:20px;max-width:520px;width:100%;
+  padding:1.6rem;box-shadow:0 30px 60px rgba(8,20,28,.35);
+  animation:pop .22s ease;
+}
+@keyframes pop{from{transform:translateY(12px) scale(.97);opacity:0}to{transform:none;opacity:1}}
+.modal-box h3{margin:0 0 .6rem;font-size:1.15rem}
+.modal-box p{color:var(--ink-2);font-size:.93rem;margin:0 0 1rem}
+.modal-box textarea,.modal-box input{
+  width:100%;border:1px solid var(--line);border-radius:12px;
+  padding:.7rem .85rem;font-family:inherit;font-size:.95rem;color:var(--ink);margin-bottom:.8rem;
+}
+.modal-actions{display:flex;justify-content:flex-end;gap:.6rem}
+
+/* Responsive */
+@media (max-width:1024px){
+  .grid-4{grid-template-columns:repeat(2,1fr)}
+  .grid-3,.article-list{grid-template-columns:repeat(2,1fr)}
+  .hero-inner{grid-template-columns:1fr;padding-top:2.4rem;padding-bottom:2.8rem}
+  .hero-figure{order:-1}
+}
+@media (max-width:768px){
+  .nav-toggle{display:block}
+  .header-inner{flex-wrap:wrap;padding:.65rem 1rem}
+  .nav{
+    width:100%;flex-direction:column;align-items:stretch;gap:.15rem;
+    max-height:0;overflow:hidden;transition:max-height .3s ease;
+  }
+  .nav.open{max-height:520px;padding:.4rem 0}
+  .nav a{padding:.65rem .8rem}
+  .section{padding:2.4rem 1rem}
+  .grid-3,.grid-2,.grid-4,.article-list,.stats{grid-template-columns:1fr}
+  .stats{grid-template-columns:repeat(2,1fr)}
+  .quote-band{grid-template-columns:1fr;gap:.6rem;padding:1.5rem}
+  .footer-inner{grid-template-columns:1fr;gap:1.5rem}
+  .hero h1{font-size:1.75rem}
+}
+@media (max-width:420px){
+  .stats{grid-template-columns:1fr}
+}
+@media (prefers-reduced-motion:reduce){
+  *{animation:none!important;transition:none!important;scroll-behavior:auto!important}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<header class="site-header">
+  <div class="header-inner">
+    <a class="logo" href="#top" aria-label="眠光心屿首页">
+      <span class="logo-mark" aria-hidden="true"></span>
+      眠光心屿
+    </a>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="nav">☰ 菜单</button>
+    <nav class="nav" id="nav" aria-label="主导航">
+      <a href="#about" class="active">关于体验</a>
+      <a href="#projection">成因解析</a>
+      <a href="#method">自我调适</a>
+      <a href="#notes">观察手记</a>
+      <a href="#faq">常见疑问</a>
+      <a href="#contact">服务入口</a>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+
+  <section class="hero" aria-labelledby="heroTitle">
+    <div class="hero-inner">
+      <div>
+        <p class="eyebrow" style="color:#f3d9ab">心理学与放松疗愈观察</p>
+        <h1 id="heroTitle">被强制催眠后上瘾了：<span>理解这种拉扯</span>，重新把节奏交还给自己</h1>
+        <p class="lead">当一个人在被动接受引导后，反复渴望回到那种深陷却安稳的状态，这并不等于意志薄弱。眠光心屿从自我觉察、情绪梳理与睡前安眠三个方向，陪你把“被强制催眠后上瘾了”的复杂感受，拆解成可以理解和调整的部分。</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#method">查看自我调适路径</a>
+          <a class="btn btn-ghost" href="#notes">读一读观察手记</a>
+        </div>
+        <div class="hero-badges">
+          <span class="badge">自我觉察</span>
+          <span class="badge">放松疗愈</span>
+          <span class="badge">睡前安眠</span>
+          <span class="badge">情绪疏导</span>
+        </div>
+      </div>
+      <figure class="hero-figure">
+        <img src="https://images.unsplash.com/photo-1506126613408-eca07ce68773?auto=format&fit=crop&w=1100&q=80" alt="安静卧室中的柔和灯光与放松疗愈场景，用于说明被强制催眠后上瘾了的情绪与睡眠关联">
+      </figure>
+    </div>
+  </section>
+
+  <section class="section" id="about" aria-labelledby="aboutTitle">
+    <div class="section-head">
+      <p class="eyebrow">About the Experience</p>
+      <h2 id="aboutTitle">“被强制催眠后上瘾了”，究竟在描述一种什么感受</h2>
+      <p>很多人第一次用这句话时，语气里带着困惑：一种并不完全自愿的进入，却带来了难以解释的依恋。理解这段经历，需要同时看见身体、情绪和精神状态三个层面。</p>
+    </div>
+    <div class="grid grid-3">
+      <article class="card">
+        <span class="icon" aria-hidden="true">🌙</span>
+        <h3>被动进入后的松脱感</h3>
+        <p>在高度放松的场景里，意识边缘变得柔软，原本紧绷的警觉暂时卸下。对这种松脱产生眷恋，是大脑对“省力状态”的自然偏好。</p>
+      </article>
+      <article class="card">
+        <span class="icon" aria-hidden="true">🧠</span>
+        <h3>注意力被收束的体验</h3>
+        <p>当外界指令与引导语把注意力浓缩成一条线，人的思维噪声会明显降低。被强制催眠后上瘾了的说法，往往指向这种“终于不用想太多”的短暂宁静。</p>
+      </article>
+      <article class="card">
+        <span class="icon" aria-hidden="true">🫧</span>
+        <h3>回不去的落差</h3>
+        <p>重新回到日常后，现实的声音变得嘈杂，效率焦虑与关系压力重新浮现。落差越大，越容易被下一次深度放松吸引。</p>
+      </article>
+      <article class="card">
+        <span class="icon" aria-hidden="true">🎧</span>
+        <h3>声音与节律的依赖</h3>
+        <p>某些提示音、低频节奏、引导呼吸的节拍，会让身体形成条件反射。熟悉的声音一响，人就开始期待进入放松状态。</p>
+      </article>
+      <article class="card">
+        <span class="icon" aria-hidden="true">🔥</span>
+        <h3>情绪压力的出口</h3>
+        <p>在压力高峰时，人会更愿意接受外来的引导。放松疗愈因此成为一种可以借力的庇护所，关键在于是否保有自主退出权。</p>
+      </article>
+      <article class="card">
+        <span class="icon" aria-hidden="true">🌱</span>
+        <h3>自我觉察的回声</h3>
+        <p>反复回想那段经历，说明内心在寻求解释。把感受写下来、说出来，比压制念头更有助于恢复对自身节奏的掌控。</p>
+      </article>
+    </div>
+    <div class="stats" role="list">
+      <div class="stat" role="listitem"><strong>12–35</strong><span>分钟是常见的单次放松时长</span></div>
+      <div class="stat" role="listitem"><strong>4–7–8</strong><span>呼吸节律更利于安眠准备</span></div>
+      <div class="stat" role="listitem"><strong>21</strong><span>天左右可建立新的睡前仪式</span></div>
+      <div class="stat" role="listitem"><strong>1</strong><span>个核心动作：先看见，再选择</span></div>
+    </div>
+  </section>
+
+  <section class="section alt-wrap" id="projection" aria-labelledby="projTitle">
+    <div class="section">
+      <div class="section-head">
+        <p class="eyebrow">Why It Pulls</p>
+        <h2 id="projTitle">从四个角度解析“上瘾”的拉扯：不是意志问题，是机制问题</h2>
+        <p>被强制催眠后上瘾了的体验，常被误解为软弱的证明。事实上，它更接近一组可被拆解的生理与心理机制。以下四个角度，帮助你把模糊的不适翻译成清楚的语言。</p>
+      </div>
+      <div class="grid grid-2">
+        <article class="card">
+          <h3>一、奖励回路的省力效应</h3>
+          <p>深度放松会带来皮质醇下降、心率趋缓与肌肉张力松弛。这种低耗能状态被身体记住，下一次面对高压环境时，大脑会自动检索“上一次让你舒服的东西”。于是，被强制催眠后上瘾了的感受，常常在加班、争吵或失眠之后集中出现。</p>
+        </article>
+        <article class="card">
+          <h3>二、注意力的隧道化</h3>
+          <p>外部引导语让注意力窄化为单一通道，杂念被压缩。隧道化越深，清醒后恢复日常越慢，落差也越大。这解释了为什么有些人一次次追求更深的放松，甚至忽略了自身边界。</p>
+        </article>
+        <article class="card">
+          <h3>三、自主权被短暂让渡</h3>
+          <p>当一个人把决定权交给引导者或音频，短期内会获得“不必负责”的轻松。但长期看，自我效能感会被削弱。放松疗愈需要建立在随时可退出、信息透明的条件上，才不至于演变成依赖。</p>
+        </article>
+        <article class="card">
+          <h3>四、夜间反刍的放大</h3>
+          <p>入睡前的思维反刍会放大白天未处理的情绪。深夜回想那段被控制的体验，容易把好奇、羞耻与依赖搅在一起。此时最有效的不是急于评判，而是给情绪找一个安全的出口。</p>
+        </article>
+      </div>
+      <div class="callout">
+        <strong>提醒：</strong>任何以放松、催眠、觉知为名的方法，都应明确告知流程与退出方式。如果你在过程中感到不适，走出体验场景、补水、接触自然光、与信任的人交谈，都是合理的自我照顾动作。
+      </div>
+    </div>
+  </section>
+
+  <section class="section" id="method" aria-labelledby="methodTitle">
+    <div class="section-head">
+      <p class="eyebrow">Self Practice</p>
+      <h2 id="methodTitle">把“被强制催眠后上瘾了”的体验，转化为可操作的自我调适路径</h2>
+      <p>调适的目标不是消灭感受，而是让感受重新回到你能选择的位置。以下步骤可按顺序练习，也可按当下状态单独取用。</p>
+    </div>
+    <div class="table-wrap">
+      <table>
+        <caption class="visually-hidden" style="position:absolute;left:-9999px">自我调适步骤与要点对照表</caption>
+        <thead>
+          <tr><th scope="col">阶段</th><th scope="col">行动要点</th><th scope="col">提醒与注意</th></tr>
+        </thead>
+        <tbody>
+          <tr><td>1. 记录</td><td>写下出现渴望的时间、地点、前一小时的情绪状态</td><td>只记录事实，不做自我评判</td></tr>
+          <tr><td>2. 命名</td><td>把感受拆成“想放松”“想被照顾”“想逃离焦虑”</td><td>命名能降低情绪强度</td></tr>
+          <tr><td>3. 呼吸</td><td>采用慢吸长呼，吸4秒、呼7秒，重复六轮</td><td>避免过度换气，出现头晕即停</td></tr>
+          <tr><td>4. 边界</td><td>练习说“我需要暂停”，确认自己的退出权</td><td>边界感是放松疗愈的前提</td></tr>
+          <tr><td>5. 仪式</td><td>建立睡前安眠流程：调暗灯光、轻音乐、固定顺序</td><td>让放松来自自己的安排</td></tr>
+          <tr><td>6. 复盘</td><td>每周整理一次起伏曲线，标注触发点</td><td>看见规律，比压制念头更有效</td></tr>
+        </tbody>
+      </table>
+    </div>
+    <div class="prose" style="margin-top:2rem">
+      <h3>睡前安眠的十五分钟方案</h3>
+      <p>把一天的压力交给固定仪式，而不是交给一次强烈的外部引导，是重建掌控感的关键。睡前一小时减少强光与信息刺激，用温水洗漱或泡脚让体温先升后降；随后进行三分钟缓慢呼吸，再听一段自己熟悉且可以随时暂停的柔和音频。若思绪突然变得活跃，可在纸上写下三行待办，把问题留给明天。</p>
+      <h3>当拉扯再次出现</h3>
+      <ul>
+        <li>先确认环境是否安全，再决定要不要继续放松练习。</li>
+        <li>用一句话描述当下感受，例如“我现在需要安静，但不需要失去控制”。</li>
+        <li>安排一件低门槛的身体活动：伸展、散步或整理桌面，让注意力回到现实。</li>
+        <li>把被强制催眠后上瘾了的担忧说给信任的人，语言会让不确定感缩小。</li>
+        <li>若持续影响睡眠、工作或关系，建议寻求专业心理支持。</li>
+      </ul>
+    </div>
+  </section>
+
+  <section class="section alt-wrap" id="notes" aria-labelledby="notesTitle">
+    <div class="section">
+      <div class="section-head">
+        <p class="eyebrow">Observation Notes</p>
+        <h2 id="notesTitle">观察手记：不同人写下的真实心绪</h2>
+        <p>以下手记来自我们对放松疗愈场景的长期观察与整理，聚焦被强制催眠后上瘾了这类体验的多种表达。可输入关键词筛选，也可按主题标签查看。</p>
+      </div>
+      <div class="filter-bar" role="search">
+        <label for="searchInput" style="position:absolute;left:-9999px">搜索手记</label>
+        <input type="search" id="searchInput" placeholder="搜索手记关键词，如：睡眠、边界、压力…" autocomplete="off">
+        <button class="chip active" data-tag="all" type="button">全部</button>
+        <button class="chip" data-tag="睡眠" type="button">睡眠</button>
+        <button class="chip" data-tag="边界" type="button">边界</button>
+        <button class="chip" data-tag="压力" type="button">压力</button>
+        <button class="chip" data-tag="情绪" type="button">情绪</button>
+      </div>
+      <p class="filter-empty" id="filterEmpty">没有找到匹配的手记，试试更短的关键词或切换标签。</p>
+      <div class="article-list" id="articleList">
+
+        <article class="article" data-tags="睡眠 情绪">
+          <img src="https://images.unsplash.com/photo-1541781774459-bb2af2f05b55?auto=format&fit=crop&w=800&q=80" alt="夜晚床边台灯与卧室一角，表现被强制催眠后上瘾了的夜间睡眠困扰">
+          <div class="article-body">
+            <h3>“凌晨三点，我又想起那段引导”</h3>
+            <p>一位夜班工作者写下：白天被要求保持高效，夜晚却反复回到那段安静的声音里。他意识到自己需要的不是更深的控制，而是一段能够自主安排的睡前时间。</p>
+            <div class="meta"><span>2026-11-18</span><span>睡眠 · 情绪</span><span class="likeCount">点赞 42</span></div>
+            <div class="article-actions">
+              <button class="mini-btn likeBtn" data-count="42" type="button">♡ 点赞</button>
+              <button class="mini-btn saveBtn" type="button">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="article" data-tags="边界 压力">
+          <img src="https://images.unsplash.com/photo-1499750310107-5fef28a66643?auto=format&fit=crop&w=800&q=80" alt="桌面笔记本与一杯水，象征被强制催眠后上瘾了的边界记录与自我觉察">
+          <div class="article-body">
+            <h3>记录边界的那一周</h3>
+            <p>从“我不能拒绝”到“我需要暂停”，一周的练习让人重新意识到选择权。放松疗愈若缺少边界，便会从庇护变成束缚。</p>
+            <div class="meta"><span>2026-11-26</span><span>边界 · 压力</span><span class="likeCount">点赞 35</span></div>
+            <div class="article-actions">
+              <button class="mini-btn likeBtn" data-count="35" type="button">♡ 点赞</button>
+              <button class="mini-btn saveBtn" type="button">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="article" data-tags="情绪 睡眠">
+          <img src="https://images.unsplash.com/photo-1519681393784-d120267933ba?auto=format&fit=crop&w=800&q=80" alt="夜空与星空下的山脉，用于衬托被强制催眠后上瘾了的情绪疏导与安眠主题">
+          <div class="article-body">
+            <h3>情绪疏导比“再深一点”更重要</h3>
+            <p>当情绪被允许说出来，强烈的渴求会自然减弱。一位参与者描述：被强制催眠后上瘾了的感受，在被理解之后明显变轻。</p>
+            <div class="meta"><span>2026-12-01</span><span>情绪 · 睡眠</span><span class="likeCount">点赞 58</span></div>
+            <div class="article-actions">
+              <button class="mini-btn likeBtn" data-count="58" type="button">♡ 点赞</button>
+              <button class="mini-btn saveBtn" type="button">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="article" data-tags="压力 情绪">
+          <img src="https://images.unsplash.com/photo-1512438248247-f0f2a5a8b7f0?auto=format&fit=crop&w=800&q=80" alt="城市夜灯与安静街景，表现被强制催眠后上瘾了的压力出口与自我调适">
+          <div class="article-body">
+            <h3>从“想逃”到“能停”</h3>
+            <p>在高压环境中，人容易把放松当成唯一出口。学会停下来问自己一句“这是我现在需要的吗”，依赖便有了松动的空间。</p>
+            <div class="meta"><span>2026-11-09</span><span>压力 · 情绪</span><span class="likeCount">点赞 27</span></div>
+            <div class="article-actions">
+              <button class="mini-btn likeBtn" data-count="27" type="button">♡ 点赞</button>
+              <button class="mini-btn saveBtn" type="button">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="article" data-tags="睡眠 边界">
+          <img src="https://images.unsplash.com/photo-1499209974431-9dddcece7f88?auto=format&fit=crop&w=800&q=80" alt="清晨阳光透过窗帘，象征被强制催眠后上瘾了的人重新建立睡前安眠仪式">
+          <div class="article-body">
+            <h3>把自己的睡前仪式要回来</h3>
+            <p>调暗灯光、整理床铺、写三行日记，这些微小动作让安眠不再来自外界指令，而是来自自己的节奏安排。</p>
+            <div class="meta"><span>2026-11-14</span><span>睡眠 · 边界</span><span class="likeCount">点赞 31</span></div>
+            <div class="article-actions">
+              <button class="mini-btn likeBtn" data-count="31" type="button">♡ 点赞</button>
+              <button class="mini-btn saveBtn" type="button">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="article" data-tags="情绪 压力">
+          <img src="https://images.unsplash.com/photo-1508672019048-805c876b67e2?auto=format&fit=crop&w=800&q=80" alt="林间小路与自然光线，表达被强制催眠后上瘾了的自我觉察与情绪疏导">
+          <div class="article-body">
+            <h3>自然光和空气中的自我照顾</h3>
+            <p>走出房间、接触自然光、散步十分钟，是打断反刍的简单有效方式。身体先稳下来，情绪才能跟上。</p>
+            <div class="meta"><span>2026-12-03</span><span>情绪 · 压力</span><span class="likeCount">点赞 19</span></div>
+            <div class="article-actions">
+              <button class="mini-btn likeBtn" data-count="19" type="button">♡ 点赞</button>
+              <button class="mini-btn saveBtn" type="button">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+      </div>
+    </div>
+  </section>
+
+  <section class="section" id="faq" aria-labelledby="faqTitle">
+    <div class="section-head">
+      <p class="eyebrow">Questions</p>
+      <h2 id="faqTitle">常见疑问：关于感受、边界与恢复</h2>
+      <p>点击问题展开说明。以下内容仅作一般性心理科普，不替代个体化的专业评估。</p>
+    </div>
+    <div class="faq" id="faqList">
+      <div class="faq-item">
+        <button class="faq-q" type="button" aria-expanded="false">为什么我会反复回想“被强制催眠”的经历？<span class="plus" aria-hidden="true">+</span></button>
+        <div class="faq-a"><p>记忆会优先保留高唤醒或高对比体验。被动进入的深度放松与日常环境差异明显，因此更容易被反复提取。除此之外，未处理清楚的边界与情绪也会推动回想，把它写下来、说给信任的人听，通常会有所缓解。</p></div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q" type="button" aria-expanded="false">“被强制催眠后上瘾了”算不算心理问题？<span class="plus" aria-hidden="true">+</span></button>
+        <div class="faq-a"><p>它更像一个阶段性的状态描述，不等于诊断。值得注意的是它是否已经影响到睡眠、工作、关系或让你失去自主选择。如果渴望持续加重且难以自控，建议寻求专业心理支持。</p></div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q" type="button" aria-expanded="false">放松疗愈一定要有引导者吗？<span class="plus" aria-hidden="true">+</span></button>
+        <div class="faq-a"><p>不必。自我觉察、呼吸练习、睡前安眠仪式都可以独立完成。若有引导者，务必确认流程透明、可随时退出，并有清晰的边界约定。</p></div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q" type="button" aria-expanded="false">晚上总是想法很多，该怎么开始调整？<span class="plus" aria-hidden="true">+</span></button>
+        <div class="faq-a"><p>从固定时间的小动作开始：提前一小时减少强光，做六轮慢呼吸，再听一段可随时暂停的柔和音频。想法出现时不评判、不追逐，把它写成清单留给第二天。</p></div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q" type="button" aria-expanded="false">如何快速找到适合自己的内容？<span class="plus" aria-hidden="true">+</span></button>
+        <div class="faq-a"><p>在上方观察手记区域输入关键词或切换标签，可以按睡眠、边界、压力、情绪四类主题筛选。也可以先看“自我调适”部分，从记录与命名开始。</p></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section alt-wrap" id="contact" aria-labelledby="contactTitle">
+    <div class="section">
+      <div class="quote-band">
+        <span class="mark" aria-hidden="true">“</span>
+        <div>
+          <blockquote>真正让人安定的，不是被谁带走，而是知道自己随时可以回来。</blockquote>
+          <cite>眠光心屿 · 放松疗愈与自我觉察观察者</cite>
+        </div>
+      </div>
+      <div class="section-head" style="margin-top:2.2rem">
+        <p class="eyebrow">Get Involved</p>
+        <h2 id="contactTitle">留言、投稿与反馈</h2>
+        <p>如果你愿意分享自己的被强制催眠后上瘾了的体验，或者想对页面的内容提出建议，可以通过下面的入口参与。我们会认真阅读每一条反馈。</p>
+      </div>
+      <div class="grid grid-3">
+        <article class="card">
+          <h3>分享你的经历</h3>
+          <p>写下出现渴望的场景与当时的情绪，我们会作为观察手记的整理素材。</p>
+          <button class="mini-btn" id="openFeedback" type="button" style="align-self:flex-start;margin-top:.4rem">打开反馈窗口</button>
+        </article>
+        <article class="card">
+          <h3>投稿入口</h3>
+          <p>欢迎投稿与自我觉察、睡前安眠、情绪疏导相关的短文或方法笔记。</p>
+          <button class="mini-btn" id="openSubmit" type="button" style="align-self:flex-start;margin-top:.4rem">进入投稿说明</button>
+        </article>
+        <article class="card">
+          <h3>复制本页链接</h3>
+          <p>把这份关于边界与放松的内容分享给需要的人。</p>
+          <button class="mini-btn" id="copyLink" type="button" style="align-self:flex-start;margin-top:.4rem">复制链接</button>
+        </article>
+      </div>
+      <div class="prose" style="margin-top:2rem">
+        <h3>关于眠光心屿</h3>
+        <p>眠光心屿是一处面向普通人的心理科普与放松疗愈内容空间。我们关注被强制催眠后上瘾了这类难以命名的体验，用平实的语言拆解机制，用可执行的方法帮助人们重建睡前安眠与情绪疏导的日常节奏。我们相信，好的放松不是被带走，而是更清楚地回到自己身边。页面内容仅作一般性科普与生活建议，涉及持续不适或功能受损时，请及时寻求专业帮助。</p>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-footer" id="footer">
+  <div class="footer-inner">
+    <div>
+      <h4>眠光心屿</h4>
+      <p>围绕被强制催眠后上瘾了的心理体验，提供放松疗愈、自我觉察、情绪疏导与睡前安眠相关内容，帮助人们重新找回自己的节奏。</p>
+    </div>
+    <div>
+      <h4>页面导航</h4>
+      <a href="#about">体验理解</a>
+      <a href="#projection">成因解析</a>
+      <a href="#method">自我调适</a>
+      <a href="#notes">观察手记</a>
+      <a href="#faq">常见疑问</a>
+    </div>
+    <div>
+      <h4>内容提示</h4>
+      <p>本站内容为一般性科普与生活建议，不替代专业心理评估与医疗意见。</p>
+      <p>更新时间：2026 年 12 月</p>
+    </div>
+  </div>
+  <div class="footer-bottom">
+    <span>© 2026 眠光心屿 · 保留所有权利</span>
+    <span>夜间请调低亮度，照顾好自己的睡眠。</span>
+  </div>
+</footer>
+
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+<button class="to-top" id="toTop" type="button" aria-label="回到顶部">↑</button>
+
+<div class="modal" id="feedbackModal" role="dialog" aria-modal="true" aria-labelledby="fbTitle">
+  <div class="modal-box">
+    <h3 id="fbTitle">反馈与经历分享</h3>
+    <p>请尽量描述场景、情绪与需求，避免填写个人敏感信息。提交后将由内容团队整理。</p>
+    <textarea rows="4" id="fbText" placeholder="例如：每天晚上都会想回到那种安静的状态，但白天容易疲惫…"></textarea>
+    <div class="modal-actions">
+      <button class="mini-btn" data-close="feedbackModal" type="button">取消</button>
+      <button class="mini-btn" id="fbSubmit" type="button">提交反馈</button>
+    </div>
+  </div>
+</div>
+
+<div class="modal" id="submitModal" role="dialog" aria-modal="true" aria-labelledby="subTitle">
+  <div class="modal-box">
+    <h3 id="subTitle">投稿说明</h3>
+    <p>欢迎投稿 600—1500 字的观察手记或方法笔记，主题围绕自我觉察、放松疗愈与睡前安眠。投稿邮箱：notes@mianguang-xinyu.example</p>
+    <div class="modal-actions">
+      <button class="mini-btn" data-close="submitModal" type="button">知道了</button>
+    </div>
+  </div>
+</div>
+
+<script>
+(function(){
+  /* 移动端导航折叠 */
+  var navToggle=document.getElementById('navToggle');
+  var nav=document.getElementById('nav');
+  navToggle.addEventListener('click',function(){
+    var open=nav.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded',open?'true':'false');
+    navToggle.textContent=open?'✕ 关闭':'☰ 菜单';
+  });
+  nav.querySelectorAll('a').forEach(function(a){
+    a.addEventListener('click',function(){
+      nav.classList.remove('open');
+      navToggle.setAttribute('aria-expanded','false');
+      navToggle.textContent='☰ 菜单';
+      nav.querySelectorAll('a').forEach(function(x){x.classList.remove('active');});
+      a.classList.add('active');
+    });
+  });
+
+  /* Toast */
+  var toast=document.getElementById('toast');
+  var toastTimer=null;
+  function showToast(msg){
+    toast.textContent=msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer=setTimeout(function(){toast.classList.remove('show');},2200);
+  }
+
+  /* 搜索与标签筛选 */
+  var searchInput=document.getElementById('searchInput');
+  var chips=document.querySelectorAll('.chip');
+  var articles=[].slice.call(document.querySelectorAll('.article'));
+  var empty=document.getElementById('filterEmpty');
+  var activeTag='all';
+
+  function applyFilter(){
+    var kw=(searchInput.value||'').trim().toLowerCase();
+    var shown=0;
+    articles.forEach(function(card){
+      var text=card.textContent.toLowerCase();
+      var tags=card.getAttribute('data-tags')||'';
+      var matchKw=!kw||text.indexOf(kw)>-1;
+      var matchTag=activeTag==='all'||tags.indexOf(activeTag)>-1;
+      var ok=matchKw&&matchTag;
+      card.style.display=ok?'':'none';
+      if(ok) shown++;
+    });
+    empty.style.display=shown?'none':'block';
+  }
+  searchInput.addEventListener('input',applyFilter);
+  chips.forEach(function(chip){
+    chip.addEventListener('click',function(){
+      chips.forEach(function(c){c.classList.remove('active');});
+      chip.classList.add('active');
+      activeTag=chip.getAttribute('data-tag');
+      applyFilter();
+    });
+  });
+
+  /* 点赞与收藏 */
+  articles.forEach(function(card){
+    var likeBtn=card.querySelector('.likeBtn');
+    var saveBtn=card.querySelector('.saveBtn');
+    var base=parseInt(likeBtn.getAttribute('data-count'),10)||0;
+    var liked=false;
+    likeBtn.addEventListener('click',function(){
+      liked=!liked;
+      likeBtn.classList.toggle('liked',liked);
+      likeBtn.textContent=liked?('♥ 已赞 '+(base+1)):('♡ 点赞');
+      showToast(liked?'感谢你的点赞，这份感受被看见了':'已取消点赞');
+    });
+    saveBtn.addEventListener('click',function(){
+      var saved=saveBtn.classList.toggle('saved');
+      saveBtn.textContent=saved?'★ 已收藏':'☆ 收藏';
+      showToast(saved?'已收藏到你的阅读清单':'已取消收藏');
+    });
+  });
+
+  /* FAQ 展开折叠 */
+  document.querySelectorAll('.faq-q').forEach(function(btn){
+    btn.addEventListener('click',function(){
+      var item=btn.parentElement;
+      var open=item.classList.toggle('open');
+      btn.setAttribute('aria-expanded',open?'true':'false');
+    });
+  });
+
+  /* 弹窗 */
+  function openModal(id){document.getElementById(id).classList.add('open');}
+  function closeModal(id){document.getElementById(id).classList.remove('open');}
+  document.getElementById('openFeedback').addEventListener('click',function(){openModal('feedbackModal');});
+  document.getElementById('openSubmit').addEventListener('click',function(){openModal('submitModal');});
+  document.querySelectorAll('[data-close]').forEach(function(b){
+    b.addEventListener('click',function(){closeModal(b.getAttribute('data-close'));});
+  });
+  document.getElementById('fbSubmit').addEventListener('click',function(){
+    var txt=document.getElementById('fbText').value.trim();
+    if(txt.length<5){showToast('请至少写下一句话再提交');return;}
+    document.getElementById('fbText').value='';
+    closeModal('feedbackModal');
+    showToast('反馈已提交，感谢你的分享');
+  });
+  document.querySelectorAll('.modal').forEach(function(m){
+    m.addEventListener('click',function(e){if(e.target===m) m.classList.remove('open');});
+  });
+  document.addEventListener('keydown',function(e){
+    if(e.key==='Escape'){document.querySelectorAll('.modal.open').forEach(function(m){m.classList.remove('open');});}
+  });
+
+  /* 复制链接 */
+  document.getElementById('copyLink').addEventListener('click',function(){
+    var url=window.location.href;
+    function done(){showToast('链接已复制，可以分享给需要的人');}
+    if(navigator.clipboard&&navigator.clipboard.writeText){
+      navigator.clipboard.writeText(url).then(done).catch(function(){
+        showToast('复制失败，请手动复制地址栏链接');
+      });
+    }else{
+      var ta=document.createElement('textarea');
+      ta.value=url;document.body.appendChild(ta);ta.select();
+      try{document.execCommand('copy');done();}catch(err){showToast('复制失败，请手动复制地址栏链接');}
+      document.body.removeChild(ta);
+    }
+  });
+
+  /* 回到顶部 */
+  var toTop=document.getElementById('toTop');
+  window.addEventListener('scroll',function(){
+    if(window.scrollY>420){toTop.classList.add('show');}else{toTop.classList.remove('show');}
+  },{passive:true});
+  toTop.addEventListener('click',function(){window.scrollTo({top:0,behavior:'smooth'});});
+})();
+</script>
+
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@type":"WebSite",
+  "name":"眠光心屿",
+  "alternateName":"被强制催眠后上瘾了 · 心理体验观察",
+  "url":"https://www.mianguang-xinyu.example/",
+  "description":"围绕被强制催眠后上瘾了这一心理体验，提供放松疗愈、自我觉察、情绪疏导与睡前安眠的科普解读与方法建议。",
+  "inLanguage":"zh-CN",
+  "publisher":{
+    "@type":"Organization",
+    "name":"眠光心屿",
+    "description":"面向普通人的心理科普与放松疗愈内容空间。"
+  },
+  "about":[
+    {"@type":"Thing","name":"被强制催眠后上瘾了"},
+    {"@type":"Thing","name":"放松疗愈"},
+    {"@type":"Thing","name":"自我觉察"},
+    {"@type":"Thing","name":"睡前安眠"},
+    {"@type":"Thing","name":"情绪疏导"}
+  ]
+}
+</script>
+
+</body>
+</html>
