@@ -1,0 +1,987 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>哪吒操殷夫人_哪吒主题同人创作_殷夫人角色故事解析</title>
+<meta name="description" content="哪吒操殷夫人主题内容站，汇集哪吒与殷夫人题材的同人创作、角色设定解析、剧情节选与创作者交流，专注东方神话人物故事的深度解读与共创。">
+<meta name="keywords" content="哪吒操殷夫人,哪吒 殷夫人,殷夫人角色,哪吒同人创作,神话人物故事">
+<meta name="author" content="哪吒操殷夫人主题站">
+<meta name="robots" content="index,follow">
+<link rel="canonical" href="https://www.example.com/nazha-yinfuren">
+<style>
+:root{
+  --brand:#2f6f6b;
+  --brand-dark:#1f4d4a;
+  --brand-light:#7fc4bd;
+  --accent:#c9564f;
+  --accent-2:#e2a13c;
+  --ink:#22303a;
+  --ink-2:#4a5a66;
+  --muted:#7d8b95;
+  --line:#dfe7e9;
+  --bg:#f4f8f8;
+  --card:#ffffff;
+  --shadow:0 6px 22px rgba(31,77,74,.10);
+  --radius:16px;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;
+  font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,-apple-system,"Segoe UI",sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.85;
+  font-size:1rem;
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:var(--brand);text-decoration:none}
+a:hover,a:focus{color:var(--accent);text-decoration:underline}
+button{font:inherit;cursor:pointer}
+h1,h2,h3,h4{line-height:1.35;margin:0 0 .6em;font-weight:700}
+h1{font-size:clamp(1.7rem,4.2vw,2.9rem)}
+h2{font-size:clamp(1.35rem,2.8vw,2rem)}
+h3{font-size:clamp(1.1rem,1.9vw,1.35rem)}
+p{margin:0 0 1em}
+ul,ol{padding-left:1.25em;margin:0 0 1em}
+:focus-visible{outline:3px solid var(--accent-2);outline-offset:3px;border-radius:6px}
+::selection{background:var(--brand-light);color:#0d2523}
+.wrap{width:min(1160px,92vw);margin-inline:auto}
+.skip{position:absolute;left:-9999px;background:var(--brand);color:#fff;padding:.6rem 1rem;border-radius:8px;z-index:99}
+.skip:focus{left:1rem;top:1rem}
+
+/* 顶部 */
+.topbar{
+  position:sticky;top:0;z-index:50;
+  background:rgba(244,248,248,.92);
+  backdrop-filter:blur(10px);
+  border-bottom:1px solid var(--line);
+}
+.topbar-inner{display:flex;align-items:center;gap:1rem;padding:.7rem 0;flex-wrap:wrap}
+.logo{
+  display:flex;align-items:center;gap:.55rem;
+  font-weight:800;font-size:1.1rem;color:var(--brand-dark);
+  letter-spacing:.5px;
+}
+.logo-mark{
+  width:38px;height:38px;border-radius:12px;
+  background:linear-gradient(135deg,var(--brand),var(--brand-light));
+  display:grid;place-items:center;color:#fff;font-size:1.05rem;
+  box-shadow:var(--shadow);
+}
+nav.mainnav{margin-left:auto}
+nav.mainnav ul{display:flex;gap:.2rem;list-style:none;padding:0;margin:0;flex-wrap:wrap}
+nav.mainnav a{
+  display:block;padding:.45rem .8rem;border-radius:999px;
+  color:var(--ink-2);font-size:.95rem;font-weight:600;
+}
+nav.mainnav a:hover,nav.mainnav a:focus{background:#e6f1f0;color:var(--brand-dark);text-decoration:none}
+nav.mainnav a.active{background:var(--brand);color:#fff}
+.navtoggle{
+  display:none;width:44px;height:44px;border:1px solid var(--line);
+  background:var(--card);border-radius:12px;color:var(--brand-dark);
+  align-items:center;justify-content:center;font-size:1.2rem;
+}
+.navtoggle:hover{background:#e6f1f0}
+
+/* 首屏 */
+.hero{
+  position:relative;overflow:hidden;
+  background:linear-gradient(160deg,#e9f4f3 0%,#f6fbfa 45%,#fdf3ee 100%);
+  border-bottom:1px solid var(--line);
+}
+.hero::after{
+  content:"";position:absolute;right:-8vw;top:-8vw;width:38vw;height:38vw;
+  background:radial-gradient(circle at 35% 35%,rgba(127,196,189,.45),transparent 65%);
+  border-radius:50%;pointer-events:none;
+}
+.hero-grid{
+  display:grid;grid-template-columns:1.15fr .85fr;gap:2.5rem;
+  align-items:center;padding:3.2rem 0 3.6rem;position:relative;z-index:1;
+}
+.hero-kicker{
+  display:inline-block;font-size:.82rem;font-weight:700;letter-spacing:1.5px;
+  color:var(--brand-dark);background:#dceeed;padding:.3rem .85rem;border-radius:999px;
+  margin-bottom:1rem;
+}
+.hero h1 span{color:var(--accent)}
+.hero p.lead{font-size:1.06rem;color:var(--ink-2);max-width:46ch}
+.hero-actions{display:flex;gap:.75rem;flex-wrap:wrap;margin-top:1.4rem}
+.btn{
+  display:inline-block;padding:.72rem 1.5rem;border-radius:999px;
+  font-weight:700;font-size:.96rem;border:1px solid transparent;
+  transition:transform .18s ease,background .18s ease,color .18s ease,box-shadow .18s ease;
+}
+.btn-primary{background:var(--brand);color:#fff;box-shadow:0 8px 20px rgba(47,111,107,.28)}
+.btn-primary:hover,.btn-primary:focus{background:var(--brand-dark);color:#fff;transform:translateY(-2px);text-decoration:none}
+.btn-ghost{background:#fff;color:var(--brand-dark);border-color:var(--line)}
+.btn-ghost:hover,.btn-ghost:focus{background:#e6f1f0;color:var(--brand-dark);text-decoration:none;transform:translateY(-2px)}
+.hero-figure{
+  border-radius:22px;overflow:hidden;box-shadow:0 18px 40px rgba(31,77,74,.18);
+  border:1px solid rgba(255,255,255,.7);
+}
+.hero-figure img{aspect-ratio:4/3;object-fit:cover;width:100%}
+.hero-stats{
+  display:grid;grid-template-columns:repeat(3,1fr);gap:1rem;margin-top:2rem;
+  border-top:1px dashed var(--line);padding-top:1.4rem;
+}
+.hero-stats strong{display:block;font-size:1.5rem;color:var(--brand-dark)}
+.hero-stats span{font-size:.86rem;color:var(--muted)}
+
+/* 通用 section */
+section{padding:3.4rem 0}
+section:nth-of-type(even){background:#fff;border-block:1px solid var(--line)}
+.sec-head{max-width:64ch;margin-bottom:2rem}
+.sec-head .eyebrow{
+  font-size:.8rem;letter-spacing:1.8px;font-weight:800;color:var(--accent);
+  text-transform:uppercase;margin-bottom:.4rem;display:block;
+}
+.sec-head p{color:var(--ink-2)}
+
+/* 卡片网格 */
+.grid{display:grid;gap:1.4rem}
+.grid-3{grid-template-columns:repeat(3,1fr)}
+.grid-2{grid-template-columns:repeat(2,1fr)}
+.grid-4{grid-template-columns:repeat(4,1fr)}
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.4rem;box-shadow:var(--shadow);
+  transition:transform .22s ease,box-shadow .22s ease,border-color .22s ease;
+}
+.card:hover,.card:focus-within{
+  transform:translateY(-5px);box-shadow:0 16px 34px rgba(31,77,74,.16);
+  border-color:var(--brand-light);
+}
+.card h3{margin-bottom:.4rem}
+.card p{color:var(--ink-2);font-size:.95rem;margin-bottom:.8rem}
+.tag{
+  display:inline-block;font-size:.76rem;font-weight:700;padding:.18rem .7rem;
+  border-radius:999px;background:#eef5f4;color:var(--brand-dark);margin:0 .3rem .5rem 0;
+}
+.tag.accent{background:#fdeee9;color:#a83f39}
+.tag.gold{background:#fbf1dd;color:#8a6115}
+.card-link{font-weight:700;font-size:.9rem}
+.card-link::after{content:" →"}
+
+/* 人物解析 */
+.person-card{
+  display:grid;grid-template-columns:180px 1fr;gap:1.5rem;align-items:start;
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.5rem;box-shadow:var(--shadow);
+  transition:border-color .2s ease,box-shadow .2s ease;
+}
+.person-card:hover{border-color:var(--brand-light);box-shadow:0 16px 34px rgba(31,77,74,.14)}
+.person-card img{border-radius:14px;aspect-ratio:1/1;object-fit:cover;width:100%}
+.person-card h3{margin-bottom:.2rem}
+.person-role{font-size:.85rem;color:var(--accent);font-weight:700;margin-bottom:.6rem}
+
+/* 工作台 */
+.studio{display:grid;grid-template-columns:1.05fr .95fr;gap:2rem;align-items:center}
+.studio-img img{border-radius:var(--radius);box-shadow:var(--shadow);border:1px solid var(--line)}
+.checklist{list-style:none;padding:0;margin:0}
+.checklist li{
+  position:relative;padding-left:1.9rem;margin-bottom:.8rem;color:var(--ink-2);
+}
+.checklist li::before{
+  content:"✓";position:absolute;left:0;top:0;
+  width:1.25rem;height:1.25rem;border-radius:50%;
+  background:var(--brand);color:#fff;font-size:.72rem;
+  display:grid;place-items:center;line-height:1;
+}
+
+/* 筛选区 */
+.filter-bar{
+  display:flex;flex-wrap:wrap;gap:.6rem;align-items:center;margin-bottom:1.6rem;
+}
+.chip{
+  padding:.42rem 1rem;border-radius:999px;border:1px solid var(--line);
+  background:#fff;color:var(--ink-2);font-size:.88rem;font-weight:600;
+  transition:all .18s ease;
+}
+.chip:hover{border-color:var(--brand-light);color:var(--brand-dark)}
+.chip[aria-pressed="true"]{background:var(--brand);color:#fff;border-color:var(--brand)}
+.search-box{
+  display:flex;align-items:center;gap:.5rem;background:#fff;
+  border:1px solid var(--line);border-radius:999px;padding:.35rem .5rem .35rem 1rem;
+  margin-left:auto;min-width:220px;
+}
+.search-box input{
+  border:0;outline:0;background:transparent;flex:1;min-width:0;
+  font-size:.92rem;color:var(--ink);padding:.25rem 0;
+}
+.search-box button{
+  border:0;background:var(--brand);color:#fff;border-radius:999px;
+  padding:.4rem .9rem;font-size:.84rem;font-weight:700;
+}
+.search-box button:hover{background:var(--brand-dark)}
+.empty-msg{
+  display:none;padding:1.5rem;border:1px dashed var(--line);border-radius:var(--radius);
+  text-align:center;color:var(--muted);background:#fff;
+}
+
+/* 互动条 */
+.actions{display:flex;gap:.5rem;flex-wrap:wrap;margin-top:.9rem;padding-top:.9rem;border-top:1px dashed var(--line)}
+.act{
+  display:inline-flex;align-items:center;gap:.35rem;
+  border:1px solid var(--line);background:#fff;border-radius:999px;
+  padding:.32rem .8rem;font-size:.82rem;font-weight:600;color:var(--ink-2);
+  transition:all .18s ease;
+}
+.act:hover{border-color:var(--brand-light);color:var(--brand-dark)}
+.act.liked{background:#fdeee9;border-color:#f3c4bc;color:#a83f39}
+.act.saved{background:#eef5f4;border-color:var(--brand-light);color:var(--brand-dark)}
+
+/* FAQ */
+.faq-item{
+  background:#fff;border:1px solid var(--line);border-radius:12px;
+  margin-bottom:.75rem;overflow:hidden;
+}
+.faq-q{
+  width:100%;text-align:left;background:transparent;border:0;
+  padding:1rem 1.2rem;font-weight:700;color:var(--ink);
+  display:flex;justify-content:space-between;gap:1rem;align-items:center;
+}
+.faq-q:hover{background:#f2f8f7}
+.faq-q .ico{transition:transform .22s ease;color:var(--brand);flex:none}
+.faq-item.open .faq-q .ico{transform:rotate(45deg)}
+.faq-a{display:none;padding:0 1.2rem 1.1rem;color:var(--ink-2);font-size:.95rem}
+.faq-item.open .faq-a{display:block}
+
+/* 时间线 */
+.timeline{position:relative;padding-left:1.6rem;margin:0}
+.timeline::before{
+  content:"";position:absolute;left:.32rem;top:.4rem;bottom:.4rem;
+  width:2px;background:linear-gradient(var(--brand-light),var(--accent-2));
+}
+.timeline li{list-style:none;position:relative;margin-bottom:1.4rem}
+.timeline li::before{
+  content:"";position:absolute;left:-1.32rem;top:.55rem;
+  width:11px;height:11px;border-radius:50%;background:var(--brand);
+  box-shadow:0 0 0 3px #e4f1ef;
+}
+.timeline strong{display:block;color:var(--brand-dark)}
+
+/* 订阅/投稿 */
+.cta-band{
+  background:linear-gradient(135deg,var(--brand-dark),var(--brand));
+  color:#fff;border-radius:22px;padding:2.4rem;
+  display:grid;grid-template-columns:1fr auto;gap:1.5rem;align-items:center;
+  box-shadow:0 18px 40px rgba(31,77,74,.28);
+}
+.cta-band h2{color:#fff;margin-bottom:.35rem}
+.cta-band p{color:#d8efec;margin:0}
+.cta-band .btn-primary{background:#fff;color:var(--brand-dark)}
+.cta-band .btn-primary:hover{background:#d8efec;color:var(--brand-dark)}
+
+/* 页脚 */
+footer{
+  background:#1c3b39;color:#c7dedb;padding:2.8rem 0 1.6rem;margin-top:0;
+}
+footer a{color:#9fd1cb}
+footer a:hover{color:#fff}
+.foot-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr 1fr;gap:1.8rem}
+.foot-grid h4{color:#fff;font-size:.95rem;margin-bottom:.8rem}
+.foot-grid ul{list-style:none;padding:0;margin:0}
+.foot-grid li{margin-bottom:.45rem;font-size:.9rem}
+.foot-bottom{
+  border-top:1px solid rgba(255,255,255,.15);margin-top:2rem;padding-top:1.1rem;
+  display:flex;justify-content:space-between;gap:1rem;flex-wrap:wrap;
+  font-size:.84rem;color:#9dbbb7;
+}
+
+/* 浮动按钮 & toast */
+.fab{
+  position:fixed;right:1.1rem;bottom:1.2rem;z-index:60;
+  display:flex;flex-direction:column;gap:.6rem;
+}
+.fab button{
+  width:46px;height:46px;border-radius:50%;border:1px solid var(--line);
+  background:#fff;color:var(--brand-dark);box-shadow:var(--shadow);
+  font-size:1rem;display:grid;place-items:center;
+}
+.fab button:hover{background:var(--brand);color:#fff;border-color:var(--brand)}
+#toTop{opacity:0;pointer-events:none;transition:opacity .25s ease}
+#toTop.show{opacity:1;pointer-events:auto}
+
+.toast{
+  position:fixed;left:50%;bottom:2rem;transform:translate(-50%,1.2rem);
+  background:#1c3b39;color:#fff;padding:.7rem 1.3rem;border-radius:999px;
+  font-size:.88rem;font-weight:600;box-shadow:0 12px 30px rgba(0,0,0,.22);
+  opacity:0;pointer-events:none;transition:all .28s ease;z-index:90;
+}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+
+/* 弹窗 */
+.modal{
+  position:fixed;inset:0;background:rgba(19,38,37,.55);z-index:100;
+  display:none;align-items:center;justify-content:center;padding:1.2rem;
+}
+.modal.open{display:flex}
+.modal-panel{
+  background:#fff;border-radius:20px;max-width:520px;width:100%;
+  padding:1.8rem;box-shadow:0 30px 60px rgba(0,0,0,.3);
+  max-height:88vh;overflow:auto;
+  animation:pop .22s ease;
+}
+@keyframes pop{from{transform:scale(.94);opacity:0}to{transform:scale(1);opacity:1}}
+.modal-panel h3{margin-bottom:.6rem}
+.modal-panel .close{
+  float:right;border:0;background:#eef5f4;color:var(--brand-dark);
+  width:34px;height:34px;border-radius:50%;font-size:1rem;
+}
+.modal-panel .close:hover{background:var(--brand);color:#fff}
+.field{display:block;margin-bottom:.9rem}
+.field span{display:block;font-size:.85rem;font-weight:700;color:var(--ink-2);margin-bottom:.3rem}
+.field input,.field textarea,.field select{
+  width:100%;border:1px solid var(--line);border-radius:10px;
+  padding:.6rem .8rem;font-size:.92rem;font-family:inherit;color:var(--ink);
+  background:#fbfdfd;
+}
+.field input:focus,.field textarea:focus,.field select:focus{
+  outline:0;border-color:var(--brand);background:#fff;
+}
+
+@media (max-width:1024px){
+  .hero-grid{grid-template-columns:1fr;gap:1.8rem;padding:2.4rem 0 2.8rem}
+  .grid-4{grid-template-columns:repeat(2,1fr)}
+  .studio{grid-template-columns:1fr}
+  .foot-grid{grid-template-columns:1fr 1fr}
+  .cta-band{grid-template-columns:1fr}
+}
+@media (max-width:768px){
+  section{padding:2.4rem 0}
+  .navtoggle{display:flex;margin-left:auto}
+  nav.mainnav{flex-basis:100%;margin-left:0;display:none}
+  nav.mainnav.open{display:block}
+  nav.mainnav ul{flex-direction:column;gap:.25rem;padding:.5rem 0 .8rem}
+  nav.mainnav a{padding:.7rem 1rem;border-radius:12px}
+  .grid-3,.grid-2,.grid-4{grid-template-columns:1fr}
+  .person-card{grid-template-columns:1fr}
+  .person-card img{max-width:160px}
+  .hero-stats{grid-template-columns:1fr;gap:.6rem;text-align:left}
+  .search-box{margin-left:0;width:100%}
+  .foot-grid{grid-template-columns:1fr}
+  .cta-band{padding:1.6rem}
+  .logo{font-size:1rem}
+}
+@media (prefers-reduced-motion:reduce){
+  *{animation:none!important;transition:none!important;scroll-behavior:auto!important}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+<a class="skip" href="#main">跳到主要内容</a>
+
+<header class="topbar">
+  <div class="wrap topbar-inner">
+    <a class="logo" href="#top" aria-label="哪吒操殷夫人主题站首页">
+      <span class="logo-mark" aria-hidden="true">吒</span>
+      <span>哪吒操殷夫人</span>
+    </a>
+    <button class="navtoggle" id="navToggle" aria-expanded="false" aria-controls="mainnav" aria-label="展开导航菜单">☰</button>
+    <nav class="mainnav" id="mainnav" aria-label="站内导航">
+      <ul>
+        <li><a href="#intro" class="active">主题导览</a></li>
+        <li><a href="#characters">角色解析</a></li>
+        <li><a href="#studio">创作现场</a></li>
+        <li><a href="#works">作品选集</a></li>
+        <li><a href="#timeline">脉络年表</a></li>
+        <li><a href="#faq">常见问答</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="main">
+  <section class="hero" id="top">
+    <div class="wrap hero-grid">
+      <div>
+        <span class="hero-kicker">东方神话 · 人物故事共创</span>
+        <h1>哪吒操殷夫人：<span>母子羁绊</span>与人物新解的创意主场</h1>
+        <p class="lead">这里围绕哪吒与殷夫人这对母子关系展开，从人物设定、情节推演到同人创作方法，记录每一位创作者对这段故事的重新想象。我们把神话中的血缘、责任与命运，写成可以讨论、可以打磨、也可以被认真对待的文本。</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#works">浏览作品选集</a>
+          <a class="btn btn-ghost" href="#studio">进入创作现场</a>
+        </div>
+        <div class="hero-stats">
+          <div><strong>128+</strong><span>已收录创作篇目</span></div>
+          <div><strong>36</strong><span>人物设定解读</span></div>
+          <div><strong>12</strong><span>季度主题企划</span></div>
+        </div>
+      </div>
+      <figure class="hero-figure">
+        <img src="https://images.unsplash.com/photo-1531259683007-016a7b628fc3?auto=format&fit=crop&w=900&q=70" alt="哪吒操殷夫人主题插画：东方神话母子人物剪影与暮色水岸" loading="lazy" width="900" height="675">
+      </figure>
+    </div>
+  </section>
+
+  <section id="intro">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="eyebrow">主题导览</span>
+        <h2>为什么哪吒与殷夫人值得被反复书写</h2>
+        <p>在封神叙事里，殷夫人是少数把“母亲”写成一个有抉择、有疼痛、也有立场的人物的角色。她不是背景板，她的每一次退让与坚持，都在推动哪吒的选择。我们把这一层关系作为整个站点的叙述核心。</p>
+      </div>
+      <div class="grid grid-3">
+        <article class="card">
+          <span class="tag accent">血缘命题</span>
+          <h3>从割肉还母说起</h3>
+          <p>“剔骨还父、削肉还母”看似决绝，其实把母子之间的伦理张力推到极致。围绕哪吒操殷夫人展开的书写，多半先要回答：当身体不再属于家族，情感还剩下什么。我们在作品集里收录了多种处理方式，有人把这一段写成告别，也有人写成重新认领。</p>
+          <a class="card-link" href="#works">查看相关篇目</a>
+        </article>
+        <article class="card">
+          <span class="tag">人物立场</span>
+          <h3>殷夫人不是陪衬</h3>
+          <p>她既是陈塘关的门内之人，也是父亲威严阴影下的缓冲带。她的沉默、她的抗辩、她在庭院中等待的那个夜晚，都构成了独立的人物弧线。本站的解析文档把殷夫人单独拎出来，从身份、行动力、情感表达三个维度逐条拆解。</p>
+          <a class="card-link" href="#characters">阅读角色解析</a>
+        </article>
+        <article class="card">
+          <span class="tag gold">创作方法</span>
+          <h3>如何把神话写像人</h3>
+          <p>神话人物的难点在于“太清楚”，观众早已知道结局。我们的方法是把镜头拉近到生活细节：一顿没吃完的饭、一句没说出口的话、一次欲言又止的对视。哪吒操殷夫人题材的创作指南，就建立在这些可被感知的细节之上。</p>
+          <a class="card-link" href="#studio">进入方法手册</a>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="characters">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="eyebrow">角色解析</span>
+        <h2>双人物档案：哪吒与殷夫人</h2>
+        <p>角色不是标签堆砌。以下两份档案基于古典文本与常见改编的交叉比对，标注了人物在关键节点的心理状态与行为动机，供创作者在写作前快速校准。</p>
+      </div>
+      <div class="grid grid-2" style="gap:1.6rem">
+        <article class="person-card">
+          <img src="https://images.unsplash.com/photo-1544005313-94ddf0286df2?auto=format&fit=crop&w=400&q=70" alt="哪吒人物设定参考图：少年面容与坚毅神情" loading="lazy" width="400" height="400">
+          <div>
+            <h3>哪吒</h3>
+            <p class="person-role">本体 · 灵珠转世 · 少年的反抗者</p>
+            <p>哪吒的行动逻辑始终围绕“我要自己说了算”。从闹海到自刎，再到莲身重生，他一次次以身体为代价换取自主权。写作时若忽略这一层，人物就会滑向单纯的叛逆符号。真正的张力在于：他既想挣脱，又在意母亲的眼泪。</p>
+            <span class="tag">自主权</span><span class="tag accent">身体叙事</span><span class="tag gold">重生</span>
+          </div>
+        </article>
+        <article class="person-card">
+          <img src="https://images.unsplash.com/photo-1494790108377-be9c29b29330?auto=format&fit=crop&w=400&q=70" alt="殷夫人人物设定参考图：温婉坚定的东方女性形象" loading="lazy" width="400" height="400">
+          <div>
+            <h3>殷夫人</h3>
+            <p class="person-role">母亲 · 陈塘关之妻 · 沉默的守护者</p>
+            <p>殷夫人的力量来自她的分寸感。她不与夫君正面冲撞，却在关键处替孩子留一条路。她的爱是克制而具体的：缝衣、备膳、守夜、替子求情。把她的行动写成段落，比让她说一段长独白更有说服力。</p>
+            <span class="tag">克制</span><span class="tag accent">母性</span><span class="tag gold">家族秩序</span>
+          </div>
+        </article>
+        <article class="person-card">
+          <img src="https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?auto=format&fit=crop&w=400&q=70" alt="李靖人物关系参考图：严肃的父辈形象" loading="lazy" width="400" height="400">
+          <div>
+            <h3>李靖（关系参照）</h3>
+            <p class="person-role">父辈 · 陈塘关总兵 · 秩序的化身</p>
+            <p>父权不是恶，而是压力本身。李靖代表的是不可协商的规则，而殷夫人代表规则内部的人情缝隙。三人的关系因此形成三角：一个要挣脱，一个要维护，一个在中间缓冲。多数情节冲突都可以从这一三角结构里找到支点。</p>
+            <span class="tag">权威</span><span class="tag">冲突源</span>
+          </div>
+        </article>
+        <article class="person-card">
+          <img src="https://images.unsplash.com/photo-1529626455594-4ff0802cfb7e?auto=format&fit=crop&w=400&q=70" alt="敖丙人物关系参考图：清冷青年与水面光影" loading="lazy" width="400" height="400">
+          <div>
+            <h3>敖丙（镜像参照）</h3>
+            <p class="person-role">对照 · 龙族血脉 · 被规训的另一面</p>
+            <p>敖丙与哪吒构成互为镜像的关系：一个被家族期待压住，一个被家族期待追赶。在涉及哪吒操殷夫人的创作中，敖丙常被用作外部视角，让读者看到这对母子关系在他人眼中的模样，这往往比自述更有穿透力。</p>
+            <span class="tag">镜像</span><span class="tag">外部视角</span>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="studio">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="eyebrow">创作现场</span>
+        <h2>把神话写成一个具体的下午</h2>
+        <p>好的母子戏不靠煽情台词撑场，靠的是一件件小事把情感垫高。下面这份写作工作清单，是我们整理出的通用流程，适用于绝大多数哪吒操殷夫人题材的短篇创作。</p>
+      </div>
+      <div class="studio">
+        <div>
+          <ul class="checklist">
+            <li><strong>先定一个具体的时刻：</strong>黄昏、雨后、灯将熄，而不是“某一天”。时间感会直接决定人物的语气。</li>
+            <li><strong>给殷夫人一件手上的活：</strong>缝补、试灯、清点行囊。手在忙，话才不会说得太直。</li>
+            <li><strong>让哪吒少说半句：</strong>他的沉默比辩解更接近人物内核，也为后文留出回响。</li>
+            <li><strong>设置一件不被解决的物件：</strong>一只没喝的汤碗、一封没寄出的信。结尾不必收束，让它悬着。</li>
+            <li><strong>控制比喻密度：</strong>每五百字不超过三处意象，剩下的交给动作和对话。</li>
+            <li><strong>回读时删掉所有形容词堆叠：</strong>把“无比悲痛的”改成“她把手按在桌上，很久才松开”。</li>
+          </ul>
+        </div>
+        <figure class="studio-img">
+          <img src="https://images.unsplash.com/photo-1455390582262-044cdead277a?auto=format&fit=crop&w=800&q=70" alt="创作工作台：笔记本、钢笔与暖光台灯，用于哪吒殷夫人故事写作" loading="lazy" width="800" height="600">
+        </figure>
+      </div>
+    </div>
+  </section>
+
+  <section id="works">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="eyebrow">作品选集</span>
+        <h2>按标签筛选，找到你想读的那一类</h2>
+        <p>下列篇目均为本站编辑整理的示例创作与解析条目。可用标签快速缩小范围，也可以直接输入关键词进行前端过滤，页面会即时给出反馈。</p>
+      </div>
+
+      <div class="filter-bar" role="group" aria-label="作品标签筛选与搜索">
+        <button class="chip" data-filter="all" aria-pressed="true">全部</button>
+        <button class="chip" data-filter="亲情" aria-pressed="false">亲情</button>
+        <button class="chip" data-filter="设定解析" aria-pressed="false">设定解析</button>
+        <button class="chip" data-filter="短篇" aria-pressed="false">短篇</button>
+        <button class="chip" data-filter="场景" aria-pressed="false">场景</button>
+        <div class="search-box">
+          <label for="searchInput" class="skip">搜索作品</label>
+          <input id="searchInput" type="search" placeholder="搜索标题或简介，如“庭院”“莲身”">
+          <button type="button" id="searchBtn">筛选</button>
+        </div>
+      </div>
+
+      <div class="grid grid-3" id="workGrid">
+        <article class="card work" data-tags="短篇,亲情">
+          <span class="tag">短篇</span><span class="tag accent">亲情</span>
+          <h3>庭院里的第二盏灯</h3>
+          <p>夜已深，殷夫人仍在院中留灯。她等的不是孩子回来吃饭，而是一个可以把话说开的时机。全文以“灯”为线索，写母子二人一次并不成功、却彼此都记住的谈话。</p>
+          <div class="actions">
+            <button class="act like" aria-label="点赞此篇目"><span aria-hidden="true">♥</span> 点赞 <b class="num">128</b></button>
+            <button class="act save" aria-label="收藏此篇目"><span aria-hidden="true">☆</span> 收藏</button>
+          </div>
+        </article>
+        <article class="card work" data-tags="设定解析">
+          <span class="tag gold">设定解析</span>
+          <h3>殷夫人的三次沉默</h3>
+          <p>沉默不是没有话说。这篇解析逐帧梳理殷夫人在三个关键场景中的停顿时长与视线方向，并给出可复用的写作处理方案，帮助创作者把“不说”变成有力的表达。</p>
+          <div class="actions">
+            <button class="act like" aria-label="点赞此篇目"><span aria-hidden="true">♥</span> 点赞 <b class="num">94</b></button>
+            <button class="act save" aria-label="收藏此篇目"><span aria-hidden="true">☆</span> 收藏</button>
+          </div>
+        </article>
+        <article class="card work" data-tags="场景,短篇">
+          <span class="tag">场景</span><span class="tag accent">短篇</span>
+          <h3>莲身之后的那碗面</h3>
+          <p>重生之后，哪吒回到熟悉却不熟悉的家中。殷夫人没有说“你回来了”，只是端上一碗还冒着热气的面。全文四百余字，几乎不写心理，全部交给动作与气味。</p>
+          <div class="actions">
+            <button class="act like" aria-label="点赞此篇目"><span aria-hidden="true">♥</span> 点赞 <b class="num">211</b></button>
+            <button class="act save" aria-label="收藏此篇目"><span aria-hidden="true">☆</span> 收藏</button>
+          </div>
+        </article>
+        <article class="card work" data-tags="设定解析,亲情">
+          <span class="tag gold">设定解析</span><span class="tag accent">亲情</span>
+          <h3>“还母”之后，情感去哪了</h3>
+          <p>从伦理角度讨论削肉还母这一情节的后果：身体层面的切割，是否必然意味着情感层面的阻断。文章给出了三种常见解读立场，并比较它们在叙事上的适用条件。</p>
+          <div class="actions">
+            <button class="act like" aria-label="点赞此篇目"><span aria-hidden="true">♥</span> 点赞 <b class="num">76</b></button>
+            <button class="act save" aria-label="收藏此篇目"><span aria-hidden="true">☆</span> 收藏</button>
+          </div>
+        </article>
+        <article class="card work" data-tags="场景">
+          <span class="tag">场景</span>
+          <h3>陈塘关的雨季</h3>
+          <p>连续的雨让整座关城都变得迟缓。雨声掩住了争吵，也掩住了道歉。这篇场景练习只写天气、屋瓦、潮气与两个人之间的距离，用来训练环境描写与情绪的同频能力。</p>
+          <div class="actions">
+            <button class="act like" aria-label="点赞此篇目"><span aria-hidden="true">♥</span> 点赞 <b class="num">63</b></button>
+            <button class="act save" aria-label="收藏此篇目"><span aria-hidden="true">☆</span> 收藏</button>
+          </div>
+        </article>
+        <article class="card work" data-tags="短篇,设定解析">
+          <span class="tag">短篇</span><span class="tag gold">设定解析</span>
+          <h3>母亲的立场不是立场</h3>
+          <p>她选择站在谁那边？答案可能比想象中复杂。这篇写作把殷夫人放在一个必须声明立场的关口，并通过她始终不肯明说的态度，把母子关系的灰阶写得更真实。</p>
+          <div class="actions">
+            <button class="act like" aria-label="点赞此篇目"><span aria-hidden="true">♥</span> 点赞 <b class="num">147</b></button>
+            <button class="act save" aria-label="收藏此篇目"><span aria-hidden="true">☆</span> 收藏</button>
+          </div>
+        </article>
+      </div>
+      <p class="empty-msg" id="emptyMsg">没有匹配的篇目。可以换一个关键词，或点击“全部”重新查看所有作品。</p>
+    </div>
+  </section>
+
+  <section id="timeline">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="eyebrow">脉络年表</span>
+        <h2>这对母子关系的关键节点</h2>
+        <p>把散落在不同文本中的片段按时间摆开，会更容易看出人物变化的轨迹。以下年表同时标注了适合展开创作的空隙位置。</p>
+      </div>
+      <ol class="timeline">
+        <li>
+          <strong>灵珠降世之前</strong>
+          怀胎三年六月的等待，是殷夫人这条人物线最早的情感投入。创作空隙在于：她在这三年里如何安放自己的不安，如何看待一个尚未出生的孩子。
+        </li>
+        <li>
+          <strong>闹海事件之后</strong>
+          家族面临外部压力，母亲在门内与门外之间被撕扯。这里的冲突不靠喊叫，靠责任与本能的对撞。
+        </li>
+        <li>
+          <strong>削肉还母</strong>
+          关系被推到极端的临界点。多数创作者会在此放慢节奏，因为这一刻决定了后面所有和解是否可信。
+        </li>
+        <li>
+          <strong>莲身重生</strong>
+          身体回来了，身份却发生了变化。殷夫人面对的是一个外形相同、内在已不相同的孩子，这为“重新认识彼此”提供了难得的叙事窗口。
+        </li>
+        <li>
+          <strong>陈塘关的最后一役</strong>
+          从母子关系延伸到更大的秩序命题。此处适合把前文积累的细节一次性收拢，让所有未说完的话在这里落地。
+        </li>
+      </ol>
+    </div>
+  </section>
+
+  <section id="faq">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="eyebrow">常见问答</span>
+        <h2>创作者最常问的六个问题</h2>
+        <p>以下问答来自站内讨论区的真实提问，整理时尽量给出可操作的建议，避免空泛的鼓励式回应。</p>
+      </div>
+
+      <div class="faq-item">
+        <button class="faq-q" aria-expanded="false">写母子戏时，最容易犯的错误是什么？<span class="ico" aria-hidden="true">+</span></button>
+        <div class="faq-a">最常见的是把情感全部交给台词。人物一旦开始解释自己的感受，张力就消失了。建议把情绪拆成动作、停顿和物件，让读者自己拼出答案。</div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q" aria-expanded="false">殷夫人可以有不同的性格设定吗？<span class="ico" aria-hidden="true">+</span></button>
+        <div class="faq-a">可以，但需要内部自洽。改动性格后，她与其他角色的关系结构也要相应调整，否则会显得人物与情节脱节。温和型、刚烈型、隐忍型都有成熟的处理路径。</div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q" aria-expanded="false">如何处理李靖这个角色才不显得脸谱化？<span class="ico" aria-hidden="true">+</span></button>
+        <div class="faq-a">把他当作“秩序的代言人”来写，而不是“坏人”。他的行为逻辑来自他所处的位置与责任，让他有一次动摇的瞬间，人物立刻就会立体起来。</div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q" aria-expanded="false">前世今生与重生设定，怎样避免逻辑漏洞？<span class="ico" aria-hidden="true">+</span></button>
+        <div class="faq-a">先明确“记得什么、忘记什么”，再让角色根据记忆状态行动。很多漏洞来自人物在同一段剧情里时而记得时而忘记，本质上是作者没有提前定好记忆规则。</div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q" aria-expanded="false">短篇的字数控制在多少比较合适？<span class="ico" aria-hidden="true">+</span></button>
+        <div class="faq-a">单一场景的短篇建议控制在 600 到 1200 字。低于 600 字往往来不及建立氛围，超过 1200 字则需要更多细节支撑，否则节奏会拖沓。</div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q" aria-expanded="false">投稿有什么具体要求？<span class="ico" aria-hidden="true">+</span></button>
+        <div class="faq-a">来稿需为原创，附上标题、三行简介与字数。涉及历史与神话设定的部分建议标注参考来源。点击页面右下角的按键可打开投稿入口查看完整说明。</div>
+      </div>
+    </div>
+  </section>
+
+  <section>
+    <div class="wrap">
+      <div class="cta-band">
+        <div>
+          <h2>把你的版本写进来</h2>
+          <p>每个人心里的殷夫人都不一样。把差异摆到桌面上，故事才会继续生长。欢迎投稿，也欢迎在讨论区留下你的见解。</p>
+        </div>
+        <div style="display:flex;gap:.7rem;flex-wrap:wrap">
+          <button class="btn btn-primary" id="openSubmit">投稿入口</button>
+          <button class="btn btn-ghost" id="openAuthor">了解创作者</button>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <div class="foot-grid">
+      <div>
+        <h4>哪吒操殷夫人主题站</h4>
+        <p style="font-size:.9rem;color:#a8c8c4;margin:0">围绕哪吒与殷夫人的人物关系，提供设定解析、写作方法与同人创作交流。本站内容以创作讨论为目的，示例篇目为演示文本。</p>
+      </div>
+      <div>
+        <h4>站内导航</h4>
+        <ul>
+          <li><a href="#intro">主题导览</a></li>
+          <li><a href="#characters">角色解析</a></li>
+          <li><a href="#studio">创作现场</a></li>
+          <li><a href="#works">作品选集</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>内容栏目</h4>
+        <ul>
+          <li><a href="#works">短篇作品</a></li>
+          <li><a href="#works">设定解析</a></li>
+          <li><a href="#timeline">脉络年表</a></li>
+          <li><a href="#faq">常见问答</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>参与方式</h4>
+        <ul>
+          <li><a href="#" id="footSubmit">投稿入口</a></li>
+          <li><a href="#faq">投稿要求</a></li>
+          <li><a href="#top">返回顶部</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="foot-bottom">
+      <span>© 2026 哪吒操殷夫人主题站 · 内容示例与演示用途</span>
+      <span>更新于 2026 年 12 月 3 日</span>
+    </div>
+  </div>
+</footer>
+
+<div class="fab">
+  <button id="copyLink" aria-label="复制本页链接" title="复制链接">🔗</button>
+  <button id="toTop" aria-label="回到顶部" title="回到顶部">↑</button>
+</div>
+
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<!-- 投稿弹窗 -->
+<div class="modal" id="submitModal" role="dialog" aria-modal="true" aria-labelledby="submitTitle">
+  <div class="modal-panel">
+    <button class="close" data-close aria-label="关闭弹窗">✕</button>
+    <h3 id="submitTitle">投稿入口</h3>
+    <p style="color:var(--ink-2);font-size:.93rem">请填写基本稿件信息，我们会按提交顺序安排审读。示例页面仅演示提交反馈，不会真实发送数据。</p>
+    <form id="submitForm">
+      <label class="field"><span>篇目标题</span><input type="text" required placeholder="例如：庭院里的第二盏灯"></label>
+      <label class="field"><span>作品类型</span>
+        <select>
+          <option>短篇创作</option>
+          <option>设定解析</option>
+          <option>场景练习</option>
+          <option>评论随笔</option>
+        </select>
+      </label>
+      <label class="field"><span>字数区间</span><input type="text" placeholder="例如：800-1200 字"></label>
+      <label class="field"><span>三行简介</span><textarea rows="3" placeholder="用两三句话说明你的故事从哪个细节切入"></textarea></label>
+      <button class="btn btn-primary" type="submit">提交稿件</button>
+    </form>
+  </div>
+</div>
+
+<!-- 作者弹窗 -->
+<div class="modal" id="authorModal" role="dialog" aria-modal="true" aria-labelledby="authorTitle">
+  <div class="modal-panel">
+    <button class="close" data-close aria-label="关闭弹窗">✕</button>
+    <h3 id="authorTitle">关于本页创作者</h3>
+    <p style="color:var(--ink-2);font-size:.93rem">本站内容由一支专注于东方神话人物书写的编辑小组整理。我们更愿意把注意力放在人物的行为逻辑上，而不是替他们贴标签。</p>
+    <ul style="color:var(--ink-2);font-size:.93rem">
+      <li>编辑团队：神话人物写作研究小组</li>
+      <li>内容方向：人物关系解析、场景化写作方法、短篇共创</li>
+      <li>更新频率：每季度一次主题企划，日常不定期补充条目</li>
+      <li>交流方式：站内讨论区与投稿入口</li>
+    </ul>
+    <p style="color:var(--ink-2);font-size:.93rem;margin-bottom:0">如果你对某个角色的处理有自己的想法，欢迎通过投稿告诉我们。</p>
+  </div>
+</div>
+
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@type":"WebSite",
+  "name":"哪吒操殷夫人主题站",
+  "alternateName":"哪吒操殷夫人",
+  "url":"https://www.example.com/nazha-yinfuren",
+  "description":"围绕哪吒与殷夫人人物关系展开的同人创作、角色设定解析与写作方法分享平台。",
+  "inLanguage":"zh-CN",
+  "publisher":{
+    "@type":"Organization",
+    "name":"哪吒操殷夫人主题站",
+    "url":"https://www.example.com"
+  },
+  "potentialAction":{
+    "@type":"SearchAction",
+    "target":"https://www.example.com/nazha-yinfuren?q={search_term_string}",
+    "query-input":"required name=search_term_string"
+  }
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@type":"FAQPage",
+  "mainEntity":[
+    {"@type":"Question","name":"写母子戏时，最容易犯的错误是什么？","acceptedAnswer":{"@type":"Answer","text":"最常见的是把情感全部交给台词。建议把情绪拆成动作、停顿和物件，让读者自己拼出答案。"}},
+    {"@type":"Question","name":"殷夫人可以有不同的性格设定吗？","acceptedAnswer":{"@type":"Answer","text":"可以，但需要内部自洽，性格调整后人物关系结构也要相应调整。"}},
+    {"@type":"Question","name":"如何处理李靖这个角色才不显得脸谱化？","acceptedAnswer":{"@type":"Answer","text":"把他当作秩序的代言人来写，并给他一次动摇的瞬间。"}},
+    {"@type":"Question","name":"前世今生与重生设定，怎样避免逻辑漏洞？","acceptedAnswer":{"@type":"Answer","text":"先明确角色记得什么、忘记什么，再让角色根据记忆状态行动。"}},
+    {"@type":"Question","name":"短篇的字数控制在多少比较合适？","acceptedAnswer":{"@type":"Answer","text":"单一场景的小短篇建议控制在600到1200字。"}},
+    {"@type":"Question","name":"投稿有什么具体要求？","acceptedAnswer":{"@type":"Answer","text":"来稿需为原创，附标题、三行简介与字数，神话设定部分建议标注参考来源。"}}
+  ]
+}
+</script>
+
+<script>
+(function(){
+  /* 移动端导航折叠 */
+  var toggle = document.getElementById('navToggle');
+  var nav = document.getElementById('mainnav');
+  toggle.addEventListener('click', function(){
+    var open = nav.classList.toggle('open');
+    toggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+    toggle.textContent = open ? '✕' : '☰';
+  });
+  nav.addEventListener('click', function(e){
+    if(e.target.tagName === 'A' && window.innerWidth <= 768){
+      nav.classList.remove('open');
+      toggle.setAttribute('aria-expanded','false');
+      toggle.textContent = '☰';
+    }
+  });
+
+  /* Toast */
+  var toast = document.getElementById('toast');
+  var toastTimer;
+  function showToast(msg){
+    toast.textContent = msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toast.classList.remove('show'); }, 2000);
+  }
+
+  /* 返回顶部 */
+  var toTop = document.getElementById('toTop');
+  window.addEventListener('scroll', function(){
+    if(window.scrollY > 420){ toTop.classList.add('show'); }
+    else { toTop.classList.remove('show'); }
+  }, {passive:true});
+  toTop.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+
+  /* 点赞与收藏 */
+  document.querySelectorAll('.act.like').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var numEl = btn.querySelector('.num');
+      var n = parseInt(numEl.textContent, 10);
+      var liked = btn.classList.toggle('liked');
+      numEl.textContent = liked ? n + 1 : n - 1;
+      showToast(liked ? '已点赞，感谢你的支持' : '已取消点赞');
+    });
+  });
+  document.querySelectorAll('.act.save').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var saved = btn.classList.toggle('saved');
+      btn.innerHTML = saved ? '<span aria-hidden="true">★</span> 已收藏' : '<span aria-hidden="true">☆</span> 收藏';
+      showToast(saved ? '已加入收藏夹' : '已取消收藏');
+    });
+  });
+
+  /* 复制链接 */
+  document.getElementById('copyLink').addEventListener('click', function(){
+    var url = window.location.href;
+    if(navigator.clipboard && navigator.clipboard.writeText){
+      navigator.clipboard.writeText(url).then(function(){
+        showToast('链接已复制到剪贴板');
+      }, function(){
+        fallbackCopy(url);
+      });
+    } else {
+      fallbackCopy(url);
+    }
+  });
+  function fallbackCopy(text){
+    var ta = document.createElement('textarea');
+    ta.value = text;
+    ta.style.position = 'fixed';
+    ta.style.opacity = '0';
+    document.body.appendChild(ta);
+    ta.select();
+    try{ document.execCommand('copy'); showToast('链接已复制到剪贴板'); }
+    catch(e){ showToast('复制失败，请手动复制地址栏链接'); }
+    document.body.removeChild(ta);
+  }
+
+  /* 标签筛选 + 搜索 */
+  var chips = Array.prototype.slice.call(document.querySelectorAll('.chip'));
+  var works = Array.prototype.slice.call(document.querySelectorAll('.work'));
+  var searchInput = document.getElementById('searchInput');
+  var emptyMsg = document.getElementById('emptyMsg');
+  var currentFilter = 'all';
+
+  function applyFilter(){
+    var kw = (searchInput.value || '').trim().toLowerCase();
+    var visible = 0;
+    works.forEach(function(w){
+      var tags = (w.getAttribute('data-tags') || '').split(',');
+      var matchTag = (currentFilter === 'all') || tags.indexOf(currentFilter) > -1;
+      var text = w.textContent.toLowerCase();
+      var matchKw = kw === '' || text.indexOf(kw) > -1;
+      var show = matchTag && matchKw;
+      w.style.display = show ? '' : 'none';
+      if(show) visible++;
+    });
+    emptyMsg.style.display = visible === 0 ? 'block' : 'none';
+  }
+
+  chips.forEach(function(chip){
+    chip.addEventListener('click', function(){
+      chips.forEach(function(c){ c.setAttribute('aria-pressed','false'); });
+      chip.setAttribute('aria-pressed','true');
+      currentFilter = chip.getAttribute('data-filter');
+      applyFilter();
+    });
+  });
+  document.getElementById('searchBtn').addEventListener('click', function(){
+    applyFilter();
+    var kw = searchInput.value.trim();
+    if(kw){ showToast('已按“' + kw + '”筛选篇目'); }
+  });
+  searchInput.addEventListener('input', applyFilter);
+  searchInput.addEventListener('keydown', function(e){
+    if(e.key === 'Enter'){ e.preventDefault(); applyFilter(); }
+  });
+
+  /* FAQ 展开折叠 */
+  document.querySelectorAll('.faq-q').forEach(function(q){
+    q.addEventListener('click', function(){
+      var item = q.closest('.faq-item');
+      var open = item.classList.toggle('open');
+      q.setAttribute('aria-expanded', open ? 'true' : 'false');
+    });
+  });
+
+  /* 弹窗 */
+  var submitModal = document.getElementById('submitModal');
+  var authorModal = document.getElementById('authorModal');
+  function openModal(m){ m.classList.add('open'); document.body.style.overflow = 'hidden'; }
+  function closeModal(m){ m.classList.remove('open'); document.body.style.overflow = ''; }
+  document.getElementById('openSubmit').addEventListener('click', function(){ openModal(submitModal); });
+  document.getElementById('footSubmit').addEventListener('click', function(e){ e.preventDefault(); openModal(submitModal); });
+  document.getElementById('openAuthor').addEventListener('click', function(){ openModal(authorModal); });
+  document.querySelectorAll('[data-close]').forEach(function(b){
+    b.addEventListener('click', function(){ closeModal(b.closest('.modal')); });
+  });
+  [submitModal, authorModal].forEach(function(m){
+    m.addEventListener('click', function(e){ if(e.target === m) closeModal(m); });
+  });
+  document.addEventListener('keydown', function(e){
+    if(e.key === 'Escape'){
+      if(submitModal.classList.contains('open')) closeModal(submitModal);
+      if(authorModal.classList.contains('open')) closeModal(authorModal);
+    }
+  });
+  document.getElementById('submitForm').addEventListener('submit', function(e){
+    e.preventDefault();
+    closeModal(submitModal);
+    showToast('稿件信息已记录，感谢你的投稿');
+    this.reset();
+  });
+
+  /* 导航高亮（滚动监听） */
+  var sections = Array.prototype.slice.call(document.querySelectorAll('main section[id]'));
+  var navLinks = Array.prototype.slice.call(document.querySelectorAll('nav.mainnav a'));
+  function highlight(){
+    var pos = window.scrollY + 120;
+    var current = sections[0];
+    sections.forEach(function(s){
+      if(s.offsetTop <= pos) current = s;
+    });
+    navLinks.forEach(function(a){
+      var match = a.getAttribute('href') === '#' + current.id;
+      a.classList.toggle('active', match);
+    });
+  }
+  window.addEventListener('scroll', highlight, {passive:true});
+  highlight();
+})();
+</script>
+</body>
+</html>
